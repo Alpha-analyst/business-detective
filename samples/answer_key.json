@@ -1,0 +1,68 @@
+{
+  "note": "Planted causes in the SYNTHETIC Kestrel Home Appliances data (FY2025 vs FY2024).",
+  "planted": [
+    {
+      "id": "P1",
+      "effect": "unit_cost",
+      "segment": {
+        "product": "Air Cooler",
+        "region": "West"
+      },
+      "sign": -1,
+      "evidence": {
+        "column": "supplier",
+        "value": "Polar Imports"
+      }
+    },
+    {
+      "id": "P2",
+      "effect": "price",
+      "segment": {
+        "product": "Mixer Grinder",
+        "channel": "Online"
+      },
+      "sign": -1,
+      "evidence": {
+        "column": "promo_code",
+        "value": "MIXFEST"
+      }
+    },
+    {
+      "id": "P3",
+      "effect": "volume",
+      "segment": {
+        "region": "South"
+      },
+      "sign": 1,
+      "evidence": {
+        "column": "customer_id",
+        "value": "CS-COASTAL"
+      }
+    },
+    {
+      "id": "P4",
+      "effect": "new",
+      "segment": {
+        "product": "Smart Fan"
+      },
+      "sign": 1
+    },
+    {
+      "id": "P5",
+      "effect": "exited",
+      "segment": {
+        "product": "Room Heater",
+        "region": "North"
+      },
+      "sign": -1
+    },
+    {
+      "id": "P6",
+      "effect": "fixed",
+      "segment": {
+        "cost_head": "Marketing"
+      },
+      "sign": -1
+    }
+  ]
+}

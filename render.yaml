@@ -1,0 +1,28 @@
+# One-click public demo on Render's free plan (512 MB, sleeps after 15 min idle, files reset on restart).
+# Render > New > Blueprint > pick this repo. It asks for the values marked sync: false.
+# Never commit a key: AI_API_KEY is entered only in Render's dashboard.
+services:
+  - type: web
+    name: business-detective
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DETECTIVE_DEMO
+        value: "1"
+      - key: DETECTIVE_DB_MEMORY
+        value: 200MB
+      - key: DETECTIVE_MAX_MB
+        value: "30"
+      - key: FINENGINE_AI
+        value: api
+      - key: AI_API_URL            # Groq: https://api.groq.com/openai/v1   DeepSeek: https://api.deepseek.com/v1
+        sync: false
+      - key: AI_MODEL              # Groq: openai/gpt-oss-120b              DeepSeek: deepseek-chat
+        sync: false
+      - key: AI_API_KEY            # optional: leave empty and visitors bring their own key
+        sync: false
+      - key: DETECTIVE_DEMO_SHARED_AI_PER_HOUR
+        value: "10"
+      - key: DETECTIVE_DEMO_SHARED_AI_PER_DAY
+        value: "80"

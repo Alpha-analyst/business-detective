@@ -1,0 +1,15 @@
+services:
+  detective:
+    build: .
+    ports: ["8001:8001"]
+    volumes: ["detective-data:/data"]
+    environment:
+      FINENGINE_AI: ${FINENGINE_AI:-off}
+      OLLAMA_URL: http://ollama:11434
+  ollama:
+    image: ollama/ollama
+    profiles: ["ai"]
+    volumes: ["ollama:/root/.ollama"]
+volumes:
+  detective-data:
+  ollama:
