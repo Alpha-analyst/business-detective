@@ -1,5 +1,7 @@
 # Business Detective AI
 
+**Live demo:** https://business-detective-v90t.onrender.com (free plan: the first visit can take about a minute to wake up)
+
 Revenue went up but profit went down. Where did the money go, and why? Business Detective splits the change in operating profit **exactly, to the paisa**, into volume, mix, price, unit cost, new and discontinued lines, and fixed costs; finds the segment behind each one; and points at what changed inside that segment. Every number opens to the order lines behind it.
 
 ![Investigation](docs/investigate.png)
