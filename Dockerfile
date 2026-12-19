@@ -9,7 +9,7 @@ FROM python:3.12-slim
 WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 DETECTIVE_DATA=/data
 # shared engine (same package FinAudit AI uses)
-ARG FINENGINE=git+https://github.com/Alpha-analyst/finengine.git
+ARG FINENGINE=https://github.com/Alpha-analyst/finengine/archive/refs/heads/main.tar.gz
 COPY pyproject.toml ./
 COPY detective/ detective/
 RUN pip install --no-cache-dir "finengine @ ${FINENGINE}" . && useradd -m app && mkdir /data && chown app /data
